@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="es">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>
+   Frixel | Portafolio profesional
+  </title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&amp;display=swap" rel="stylesheet"/>
+  <style>
+   :root{--blue:#00729F;--turq:#21C4C4;--gray:#4B4B53;--orange:#F98449}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Montserrat,Arial,sans-serif;color:var(--gray);line-height:1.65}
+header{border-bottom:3px solid var(--turq);background:white}
+nav{max-width:1120px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:12px 24px;gap:20px;flex-wrap:wrap}
+nav img{width:110px}
+nav a{color:var(--gray);text-decoration:none;font-size:14px;font-weight:700}
+nav div{display:flex;gap:20px;flex-wrap:wrap}
+main{max-width:1120px;margin:auto;padding:0 24px}
+section{padding:65px 0;scroll-margin-top:20px}
+h1,h2,h3{line-height:1.2;margin:0 0 16px}
+h1{font-size:clamp(34px,5vw,62px);letter-spacing:-2px}
+h2{font-size:32px}
+h3{font-size:19px}
+p{margin:0 0 18px}
+small,.eyebrow{font-size:12px;letter-spacing:1.5px;font-weight:700;color:var(--blue);text-transform:uppercase}
+.hero{display:grid;grid-template-columns:1.15fr 1fr;align-items:center;gap:40px}
+.hero img{width:100%;height:410px;object-fit:cover;border-radius:4px}
+.accent{color:var(--blue)}
+.cta{display:inline-block;background:var(--blue);color:white;padding:13px 22px;text-decoration:none;border-radius:4px;font-weight:700}
+.line{width:65px;height:5px;background:var(--orange);margin-bottom:20px}
+.services,.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.services div{border-top:3px solid var(--turq);background:#f4f8f9;padding:22px}
+.services p,.info p{font-size:14px;margin:0}
+.filters{display:flex;gap:10px;flex-wrap:wrap;margin:24px 0}
+button{font:inherit;cursor:pointer}
+.filters button{border:1px solid var(--blue);color:var(--blue);background:white;border-radius:30px;padding:8px 15px}
+.filters button[aria-pressed=true]{background:var(--blue);color:white}
+article{border:1px solid #e0e4e6;border-radius:5px;overflow:hidden}
+article[hidden]{display:none}
+.photo{display:block;border:0;padding:0;width:100%;background:#eef3f4}
+.photo img{width:100%;height:290px;object-fit:contain;display:block}
+.info{padding:20px}
+.info h3{margin-top:8px}
+.about{border-top:1px solid #ddd;max-width:850px}
+.contact{background:var(--blue);color:white;padding:35px;border-radius:5px}
+.contact small{color:white}
+footer{text-align:center;padding:30px;font-size:13px}
+dialog{border:0;border-radius:8px;padding:12px;max-width:94vw;max-height:94vh}
+dialog::backdrop{background:#000b}
+dialog img{display:block;max-width:85vw;max-height:75vh;margin:auto}
+dialog button{display:block;margin:0 0 10px auto;border:0;background:var(--blue);color:white;padding:8px 16px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+@media(max-width:700px){.hero,.services,.gallery{grid-template-columns:1fr}
+.hero img{height:280px}
+section{padding:38px 0}
+nav div{gap:12px}
+nav a{font-size:12px}
+}
+  </style>
+ </head>
+ <body>
+  <header>
+   <nav>
+    <a href="#inicio">
+     <img alt="Frixel Photography &amp; Digital Art" src="imagenes/logo.png"/>
+    </a>
+    <div>
+     <a href="#inicio">
+      Inicio
+     </a>
+     <a href="#sobre">
+      Sobre mí
+     </a>
+     <a href="#servicios">
+      Servicios
+     </a>
+     <a href="#proyectos">
+      Proyectos
+     </a>
+     <a href="#contacto">
+      Contacto
+     </a>
+    </div>
+   </nav>
+  </header>
+  <main>
+   <section class="hero" id="inicio">
+    <div>
+     <p class="eyebrow">
+      Portafolio profesional · 2026
+     </p>
+     <div class="line">
+     </div>
+     <h1>
+      Creatividad que
+      <span class="accent">
+       transforma ideas.
+      </span>
+     </h1>
+     <p>
+      <strong>
+       Frixel
+      </strong>
+      <br/>
+      Diseño y Comunicación Gráfica
+     </p>
+     <p>
+      Fotografía, comunicación visual y productos personalizados desde Oaxaca.
+     </p>
+     <a class="cta" href="#proyectos">
+      Explorar mis proyectos
+     </a>
+    </div>
+    <img alt="Paisaje natural fotografiado para el portafolio" src="imagenes/paisaje.webp"/>
+   </section>
+   <section class="about" id="sobre">
+    <p class="eyebrow">
+     01 / Perfil profesional
+    </p>
+    <h2>
+     Sobre mí
+    </h2>
+    <p>
+     Soy estudiante de la Universidad del valle de Mexico  de Diseño y Comunicación Gráfica y creadora de Frixel. Me interesa desarrollar soluciones visuales que respondan a las necesidades de mis clientes y de mi comunidad. Combino la fotografía, el diseño y las herramientas digitales para comunicar ideas y personalizar productos.
+    </p>
+   </section>
+   <section id="servicios">
+    <p class="eyebrow">
+     02 / Qué hago
+    </p>
+    <h2>
+     Mis servicios
+    </h2>
+    <div class="services">
+     <div>
+      <h3>
+       Fotografía
+      </h3>
+      <p>
+       Captura de paisajes, momentos y sesiones fotográficas.
+      </p>
+     </div>
+     <div>
+      <h3>
+       Diseño gráfico
+      </h3>
+      <p>
+       Carteles, publicidad y comunicación visual.
+      </p>
+     </div>
+     <div>
+      <h3>
+       Sublimación
+      </h3>
+      <p>
+       Personalización de tazas, llaveros, vasos y playeras.
+      </p>
+     </div>
+     <div>
+      <h3>
+       Edición de videos
+      </h3>
+      <p>
+       Contenido audiovisual para medios digitales.
+      </p>
+     </div>
+     <div>
+      <h3>
+       Grabado láser
+      </h3>
+      <p>
+       Personalización mediante grabado. Galería próximamente.
+      </p>
+     </div>
+    </div>
+   </section>
+   <section id="proyectos">
+    <p class="eyebrow">
+     03 / Trabajos realizados
+    </p>
+    <h2>
+     Proyectos seleccionados
+    </h2>
+    <p>
+     Una muestra de mi trabajo creativo. Selecciona una categoría o amplía las fotografías.
+    </p>
+    <div aria-label="Filtrar proyectos" class="filters">
+     <button aria-pressed="true" data-filter="Todos">
+      Todos
+     </button>
+     <button aria-pressed="false" data-filter="Fotografía">
+      Fotografía
+     </button>
+     <button aria-pressed="false" data-filter="Diseño gráfico">
+      Diseño gráfico
+     </button>
+     <button aria-pressed="false" data-filter="Personalización">
+      Personalización
+     </button>
+    </div>
+    <div class="gallery">
+     <article data-cat="Fotografía">
+      <button aria-label="Ampliar Paisaje natural" class="photo">
+       <img alt="Paisaje natural" loading="lazy" src="imagenes/paisaje.webp"/>
+      </button>
+      <div class="info">
+       <small>
+        Fotografía
+       </small>
+       <h3>
+        Paisaje natural
+       </h3>
+       <p>
+        Registro del entorno, la vegetación y los reflejos del agua.
+       </p>
+      </div>
+     </article>
+     <article data-cat="Diseño gráfico">
+      <button aria-label="Ampliar Plaza de Toros San Jerónimo" class="photo">
+       <img alt="Plaza de Toros San Jerónimo" loading="lazy" src="imagenes/lona.webp"/>
+      </button>
+      <div class="info">
+       <small>
+        Diseño gráfico
+       </small>
+       <h3>
+        Plaza de Toros San Jerónimo
+       </h3>
+       <p>
+        Diseño publicitario aplicado a una lona de gran formato.
+       </p>
+      </div>
+     </article>
+     <article data-cat="Personalización">
+      <button aria-label="Ampliar Taza romántica" class="photo">
+       <img alt="Taza romántica" loading="lazy" src="imagenes/taza.webp"/>
+      </button>
+      <div class="info">
+       <small>
+        Personalización
+       </small>
+       <h3>
+        Taza romántica
+       </h3>
+       <p>
+        Personalización de una taza para ocasiones especiales.
+       </p>
+      </div>
+     </article>
+     <article data-cat="Personalización">
+      <button aria-label="Ampliar Llavero navideño" class="photo">
+       <img alt="Llavero navideño" loading="lazy" src="imagenes/llavero.webp"/>
+      </button>
+      <div class="info">
+       <small>
+        Personalización
+       </small>
+       <h3>
+        Llavero navideño
+       </h3>
+       <p>
+        Pieza personalizada con mensaje de Navidad y Año Nuevo 2027.
+       </p>
+      </div>
+     </article>
+     <article data-cat="Personalización">
+      <button aria-label="Ampliar Vaso de capibara" class="photo">
+       <img alt="Vaso de capibara" loading="lazy" src="imagenes/vaso.webp"/>
+      </button>
+      <div class="info">
+       <small>
+        Personalización
+       </small>
+       <h3>
+        Vaso de capibara
+       </h3>
+       <p>
+        Personalización de un vaso con temática ilustrada.
+       </p>
+      </div>
+     </article>
+    </div>
+   </section>
+   <section id="contacto">
+    <div class="contact">
+     <small>
+      04 / Contacto
+     </small>
+     <h2>
+      Trabajemos juntos
+     </h2>
+     <p>
+      Frixel · Photography &amp; Digital Art
+      <br/>
+      Oaxaca, México
+     </p>
+     <p>
+      Página de Facebook: Frixel. 
+     </p>
+    </div>
+   </section>
+  </main>
+  <footer>
+   © 2026 Frixel · Portafolio profesional
+  </footer>
+  <dialog id="viewer">
+   <button id="close">
+    Cerrar ×
+   </button>
+   <img alt=""/>
+   <p id="caption">
+   </p>
+  </dialog>
+  <script>
+   const filters=document.querySelectorAll('.filters button');
+filters.forEach(b=>b.addEventListener('click',()=>{filters.forEach(x=>x.setAttribute('aria-pressed',String(x===b)));
+document.querySelectorAll('article').forEach(a=>a.hidden=b.dataset.filter!=='Todos'&&a.dataset.cat!==b.dataset.filter)}));
+const d=document.querySelector('#viewer');
+document.querySelectorAll('.photo').forEach(b=>b.addEventListener('click',()=>{const i=b.querySelector('img');
+d.querySelector('img').src=i.src;
+d.querySelector('img').alt=i.alt;
+document.querySelector('#caption').textContent=i.alt;
+d.showModal()}));
+document.querySelector('#close').onclick=()=>d.close();
+d.addEventListener('click',e=>{if(e.target===d)d.close()});
+  </script>
+ </body>
+</html>
